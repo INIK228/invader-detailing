@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INVADER — детейлинг и оклейка автомобилей в Тюмени</title>
+  <meta name="description" content="Защитная и виниловая плёнка, полировка, химчистка и шумоизоляция в студии INVADER. Рассчитайте стоимость и запишитесь в Тюмени на ул. Ю.-Р.Г. Эрвье, 32 ст1.">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0d'/%3E%3Cpath d='M12 51 30 13h8L20 51zm14 0 18-38h8L34 51z' fill='%23ffbc48'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..900&amp;family=Unbounded:wght@500..800&amp;display=swap">
+  <style>
+    :root{--bg:#101112;--black:#0b0c0d;--paper:#f8f7f4;--gold:#ffbd4b;--muted:#b3b4b6;--line:#ffffff26;--display:Unbounded,Arial,sans-serif;--gutter:clamp(24px,5.5vw,110px);color-scheme:dark}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:12px}body,h1,h2,h3,p,fieldset,figure,blockquote,dl,dd{margin:0}
+    body{background:var(--bg);color:var(--paper);font:400 16px/1.5 Onest,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    a,button{color:inherit;text-decoration:none;transition:color .22s,background .22s,border-color .22s,transform .22s}button,fieldset{padding:0;border:none;background:none;font:inherit;min-width:0}
+    button,label{cursor:pointer}svg{display:block;flex:none}img{display:block;width:100%;height:100%;object-fit:cover}button:disabled{cursor:not-allowed;opacity:.48}::selection{background:var(--gold);color:var(--black)}
+    :focus-visible,input:focus-visible+span{outline:2px solid var(--gold);outline-offset:5px} [hidden]{display:none!important}
+    /* Ключевая раскладка работает и без загрузки CDN. */
+    .flex{display:flex}.grid{display:grid}.items-center{align-items:center}.justify-between{justify-content:space-between}.relative{position:relative}.absolute{position:absolute}.inset-0{inset:0}.overflow-hidden{overflow:hidden}.w-full{width:100%}.text-left{text-align:left}.rounded-full{border-radius:999px}
+    .wrap{width:min(100% - var(--gutter)*2,1600px);margin-inline:auto}.icon{width:1.25em;height:1.25em;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+    .gold,.brand svg{color:var(--gold)}.muted{color:var(--muted)}.eyebrow{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:var(--gold);display:flex;align-items:center;gap:15px}
+    .eyebrow::before{content:'';width:40px;height:2px;background:currentColor}.brand{display:inline-flex;align-items:center;gap:10px;flex:none}.brand svg{width:46px;height:46px}
+    .brand span{font:800 23px/1 var(--display);letter-spacing:-.055em;transform:skew(-9deg)}
+    .btn,.circle{display:inline-flex;justify-content:center;align-items:center;flex-shrink:0;gap:11px;border:1px solid #ffffff52;border-radius:10px;line-height:1.25;font-weight:600}
+    .btn{min-height:56px;padding:14px 24px;font-size:15px;letter-spacing:-.02em}.btn .icon{width:21px;height:21px}.solid{background:var(--gold);color:#141210;border-color:transparent}.solid .icon{margin-left:9px;stroke-width:2}
+    .circle{border-radius:50%;width:46px;height:46px}.circle .icon{width:21px;height:21px}.rise{transition:transform .25s}
+    @media(hover:hover){.btn:not(:disabled):hover,.circle:hover{background:var(--paper);color:var(--black);border-color:var(--paper);transform:translateY(-2px)}.solid:not(:disabled):hover{background:#ffcf75;border-color:#ffcf75}.btn:hover .rise,.service:hover .rise{transform:translate(2px,-2px)}.link:hover,.nav a:hover,.rating:hover,.address:hover{color:var(--gold)}}
+    .btn:not(:disabled):active,.circle:active{transform:scale(.98)}
+    /* Шапка */
+    header{z-index:4;border-bottom:1px solid var(--line);background:var(--black)}.top{height:88px;gap:21px}.nav{gap:clamp(18px,2.2vw,42px);font-size:14px;font-weight:500;color:#e7e6e3}
+    .address{white-space:nowrap;gap:9px;font-size:13px;color:#d4d3d1;line-height:1.42}.address .icon{color:var(--gold);width:20px;height:20px}.quick{gap:10px}.quick .phone{margin-right:8px}.phone{font-weight:600;font-size:17px;letter-spacing:-.025em;white-space:nowrap}
+    .quick .btn{min-height:43px;padding:9px 16px;font-size:14px;gap:8px;border-color:#ffbd4b88;color:var(--gold)}.quick .btn:hover{background:var(--gold);color:var(--black)}.toggle,.mobile{display:none}
+    /* Обложка */
+    .hero{background:var(--black);isolation:isolate;border-bottom:1px solid var(--line)}.cover{position:absolute;inset:0;z-index:-1;max-width:1920px;margin:auto}
+    .cover img{position:absolute;inset:0 0 0 auto;width:70.5%;object-position:left center;mask-image:linear-gradient(90deg,transparent,#000 27%)}
+    .cover::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--black) 20%,rgba(11,12,13,.95) 29%,rgba(11,12,13,.72) 39%,transparent 58%),linear-gradient(0deg,var(--black),transparent 19%)}
+    .hero-body{min-height:clamp(600px,46.5vw,840px);display:flex;flex-direction:column;justify-content:center;padding-block:clamp(68px,6vw,110px) clamp(50px,4.6vw,90px)}
+    h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.047em}h1{font-size:clamp(39px,4.92vw,91px);line-height:1.09;margin:26px 0 22px -0.05em}
+    .lead{font-size:clamp(17px,1.28vw,22px);color:#c5c5c5;letter-spacing:-.015em;line-height:1.55;max-width:26em}
+    .actions{gap:14px;margin-top:36px}.actions .btn:not(.solid){background:#10111299}.actions .btn:not(.solid):hover{background:var(--paper);color:var(--black)}
+    .rating{gap:13px;align-self:flex-start;font-size:14px;margin-top:clamp(50px,5.5vw,98px)}.rating strong{font-size:23px;line-height:1;font-weight:600;letter-spacing:-.045em}
+    .stars{color:var(--gold);font-size:19px;letter-spacing:2px;line-height:1}.rating .details{border-left:1px solid #ffffff40;padding-left:17px;gap:7px}.rating .icon{width:15px;height:15px;color:var(--muted)}
+    .scroll{position:absolute;left:50%;bottom:clamp(46px,4.6vw,90px);transform:translateX(-50%);color:#ccc}.scroll .icon{height:26px;width:26px;stroke-width:1.3}.scroll:hover{transform:translate(-50%,5px);color:var(--gold)}
+    /* Услуги */
+    .section{padding-block:clamp(64px,6.4vw,115px);border-bottom:1px solid var(--line)}#services{padding-top:clamp(48px,4.7vw,84px)}h2{font-size:clamp(36px,3.5vw,64px);line-height:1.18}
+    .section-head{display:flex;align-items:center;gap:32px;margin-bottom:36px}.rule{flex:1;height:1px;background:var(--line)}.jump{display:inline-flex;align-items:center;gap:10px;font-weight:500;font-size:15px;color:var(--gold)}.jump:hover{color:white}.jump .icon{transition:transform .25s}.jump:hover .icon{transform:translate(2px,-2px)}
+    .service-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}.service{display:flex;align-items:flex-end;min-height:clamp(260px,21vw,360px);grid-column:span 4;isolation:isolate;border-radius:16px;padding:clamp(20px,2vw,36px);background:#202123}
+    .service:first-child{grid-column:span 5}.service:nth-child(2){grid-column:span 3}.service:nth-child(n+4){grid-column:span 6;min-height:clamp(220px,17vw,300px)}
+    .service img{z-index:-2;transition:transform .8s cubic-bezier(.2,.7,.25,1)}.service::before{position:absolute;content:'';inset:0;background:linear-gradient(180deg,#0001,#0001 20%,#08090aeb 100%),linear-gradient(80deg,#0006,transparent);z-index:-1}.service::after{content:'';position:absolute;inset:0;border:1px solid #ffffff20;border-radius:inherit;transition:border-color .3s}
+    .service h3{font-size:clamp(19px,1.6vw,30px);line-height:1.25;letter-spacing:-.03em;max-width:17em}.price{color:var(--gold);display:block;margin-top:10px;font-size:17px;font-weight:600}.service .circle{background:#08090a75;position:absolute;right:20px;top:20px;width:42px;height:42px;transition:background .3s,color .3s}
+    @media(hover:hover){.service:hover img{transform:scale(1.065)}.service:hover .circle{background:var(--gold);color:#111}.service:hover::after{border-color:#ffbd4b88}}
+    /* Расчёт */
+    .dark{background:var(--black)}.split{grid-template-columns:1.2fr 1fr;gap:clamp(48px,8vw,140px)}legend,.caption{font-size:13px;letter-spacing:.08em;font-weight:500;text-transform:uppercase;color:var(--muted);margin-bottom:15px;padding:0}
+    .types{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-bottom:35px}.types label,.option{position:relative}.types span{border-radius:10px;border:1px solid var(--line);background:#ffffff05;display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px 2px 14px;font-size:15px;transition:border .25s,color .25s,background .25s}
+    .types svg{width:70px;height:27px;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linejoin:round;stroke-linecap:round}.types input:checked+span{background:#ffbd4b0b;color:var(--gold);border-color:var(--gold)}.types label:hover span{border-color:var(--gold)}
+    .choice{position:absolute;width:1px;height:1px;opacity:0}.option{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);padding:18px 0;font-size:17px}.option:last-child{border-bottom:1px solid var(--line)}
+    .check{width:22px;height:22px;border-radius:6px;border:1px solid #ffffff50;display:grid;place-items:center;flex:none;transition:background .2s}.option:hover .check{border-color:var(--gold)}.check .icon{width:16px;height:16px;stroke-width:2.6;opacity:0}
+    .option input:checked+.check{background:var(--gold);color:#111;border-color:var(--gold)}.option input:checked+.check .icon{opacity:1}.item-price{flex:none;margin-left:auto;color:var(--muted);font-size:15px}.option input:checked~.item-price{color:var(--gold)}
+    .summary{align-self:start;border:1px solid var(--line);background:var(--bg);border-radius:18px;padding:clamp(26px,3.2vw,52px)}.summary .eyebrow{margin-bottom:30px}#total{font:600 clamp(30px,3vw,56px)/1.25 var(--display);letter-spacing:-.05em;display:block}#summary-line{margin:12px 0 24px;color:#d3d3d3}
+    .fine{font-size:14px;line-height:1.6;color:var(--muted)}.summary .fine{margin-top:20px}.reset{display:block;margin:20px auto 0;color:var(--muted);font-size:14px;border-bottom:1px dotted currentColor}
+    /* Отзывы и адрес */
+    .feedback{display:grid;grid-template-columns:32% 1fr;gap:16px}
+    .score,.review{border:1px solid var(--line);border-radius:16px;position:relative;overflow:hidden;background:#171819}
+    .score{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;padding:32px 16px;background:radial-gradient(ellipse at bottom,#ffbd4b12,transparent 75%),#0b0c0d}
+    .score .eyebrow::before{display:none}
+    .gauge{position:relative;max-width:320px;width:94%;aspect-ratio:2/1.18;text-align:center}
+    .gauge svg{width:100%;height:100%;color:var(--gold)}
+    .gauge b{position:absolute;left:0;right:0;bottom:15%;font:600 clamp(48px,5vw,90px)/1 var(--display);letter-spacing:-.06em}
+    .gauge .stars{position:absolute;bottom:0;left:0;right:0;font-size:clamp(16px,1.5vw,24px)}
+    .score p:last-child{color:var(--muted);font-size:15px}.score p span{margin:0 7px;color:var(--gold)}
+    .review-list{display:grid;gap:12px}
+    .review{display:grid;grid-template-columns:50px 1fr auto;column-gap:18px;row-gap:9px;align-items:center;padding:23px clamp(20px,2.1vw,38px);transition:background .25s,border-color .25s}
+    .review:hover{border-color:#ffbd4b66;background:#1c1d1f}
+    .avatar{grid-column:1;grid-row:1/3;width:50px;height:50px;display:grid;place-items:center;border-radius:50%;color:var(--gold);border:1px solid #ffbd4b40;background:#ffbd4b0c;font:500 15px var(--display)}
+    .review figcaption{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px;font-size:15px}
+    .review time{font-size:13px;color:var(--muted)}.review .stars{justify-self:end;white-space:nowrap;font-size:16px}
+    .review blockquote{grid-column:2/-1;font-size:clamp(18px,1.45vw,26px);letter-spacing:-.02em;line-height:1.35}
+    @media(max-width:975px){
+      .feedback{grid-template-columns:1fr}.score{display:grid;grid-template-columns:auto auto;justify-content:center;gap:9px 36px;padding:20px}
+      .gauge{grid-row:1/3;width:190px}.gauge b{font-size:48px}.score .eyebrow{align-self:end}.score p:last-child{align-self:start}
+    }
+    @media(max-width:600px){
+      .score{gap:6px 17px;padding:18px 12px}.gauge{width:clamp(119px,35vw,170px)}.gauge b{font-size:9vw;bottom:19%}.gauge .stars{font-size:13px}
+      .score p:last-child{font-size:13px}.score p span{margin:0 2px}.review{grid-template-columns:37px 1fr auto;gap:15px 10px;padding:19px 16px}
+      .avatar{grid-row:1;width:37px;height:37px;font-size:11px}.review figcaption{font-size:14px;display:grid;gap:2px}.review time{font-size:12px}
+      .review .stars{font-size:13px;letter-spacing:1px}.review blockquote{grid-column:1/-1;font-size:17px}
+    }
+    .contact-photo{border-radius:16px;min-height:370px}.contact-photo img{object-position:43% center}.contact-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,#090a0bdb)}.contact-photo .btn{position:absolute;z-index:1;bottom:30px;left:30px}
+    .contacts{grid-template-columns:1fr 1.22fr;gap:6vw}.contacts h2{margin-bottom:32px}.contacts dl{display:grid;gap:25px}.contacts .caption{margin-bottom:5px;font-size:12px}.contacts dd{font-size:clamp(17px,1.33vw,24px);letter-spacing:-.02em}.contacts .fine{margin-top:7px}
+    .directory .link{display:flex;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+    .directory .link::after{content:'↗';font-size:16px;color:var(--gold);margin-left:auto}
+    .messengers{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+    .messengers .btn{padding:15px 8px;gap:12px;border-color:#ffbd4b66;line-height:1.35}
+    .messengers .icon{color:var(--gold);width:25px;height:25px}
+    .messengers .btn:hover .icon{color:inherit}
+    .messengers small{display:block;font-size:13px;font-weight:400;opacity:.77;letter-spacing:0}
+    @media(max-width:440px){.street{font-size:4vw}.messengers{gap:9px}.messengers .btn{gap:7px;font-size:14px}.messengers small{font-size:12px}.messengers .icon{width:21px;height:21px}}
+    footer{padding-block:32px}.foot{gap:24px}.foot .fine{font-size:13px}.foot .brand svg{width:35px;height:35px}.foot .brand span{font-size:18px}.foot .circle{transform:rotate(-90deg)}
+    .reveal{transition:opacity .65s ease,transform .65s ease}.reveal.waiting{opacity:0;transform:translateY(24px)}.reveal.is-visible,.reveal:focus-within{opacity:1;transform:none}
+
+    @media(min-width:1921px){.cover{mask-image:linear-gradient(90deg,transparent,#000 15% 89%,transparent)}}
+    @media(max-width:1540px){.quick .btn{width:44px;padding:0;border-radius:50%}.quick .btn span{display:none}}
+    @media(max-width:1320px){:root{--gutter:4.5vw}.quick{gap:9px}.nav{gap:18px}.top{gap:15px}.actions .btn{font-size:14px;padding-inline:18px;min-height:54px}.hero-body{min-height:560px}.split{gap:5vw}}
+    @media(max-width:1200px){.top .brand span{font-size:20px}.top .brand svg{width:41px;height:41px}.top .nav{gap:14px}.top .address{font-size:12px}}
+    @media(max-width:1150px){.address{display:none}.hero-body{min-height:530px}.actions{gap:10px}.actions .btn{padding-inline:14px;gap:8px}.lead{max-width:24em}.brand span{font-size:20px}.brand svg{width:41px;height:41px}.cover img{width:68%;object-position:0 center}.service,.service:nth-child(2){grid-column:span 4}.service:first-child{grid-column:span 4}.types span{font-size:14px}.contacts{grid-template-columns:1fr 1fr;gap:3vw}}
+    @media(max-width:975px){.nav{display:none}.top{height:74px}.quick{gap:17px;margin-left:auto}.toggle{display:grid;place-content:center;gap:6px;width:40px;height:44px}.toggle i{width:27px;height:2px;background:currentColor;transition:transform .2s}.toggle[aria-expanded=true] i:first-child{transform:translateY(4px) rotate(45deg)}.toggle[aria-expanded=true] i+i{transform:translateY(-4px) rotate(-45deg)}
+      .mobile{display:block;position:absolute;left:0;right:0;top:100%;box-shadow:0 30px 50px #0008;background:var(--black);border-bottom:1px solid var(--line);padding:0 var(--gutter) 25px;max-height:calc(100dvh - 74px);overflow:auto}.mobile a{display:block;border-top:1px solid var(--line);padding:15px 0}.mobile .muted{font-size:14px;padding-bottom:0}
+      .cover img{width:62%;object-position:0 center}.cover::after{background:linear-gradient(90deg,var(--black) 23%,#0b0c0dcc 41%,transparent 72%),linear-gradient(0deg,var(--black),transparent 25%)}.actions .btn:not(.solid){background:#101112ed}.hero-body{padding-block:58px 42px;min-height:490px}.lead{font-size:16px;max-width:23em}.actions{margin-top:26px;flex-wrap:wrap}.actions .btn{font-size:13px;padding:12px;min-height:48px}.actions .btn .icon{width:18px;height:18px;margin-left:0}.scroll{display:none}.rating{margin-top:46px;font-size:13px;gap:9px}.split,.contacts{grid-template-columns:minmax(0,1fr);gap:36px}.summary{padding:32px}.service-grid{gap:12px}.service h3{font-size:17px}.service{padding:17px;min-height:235px}.service .circle{width:37px;height:37px;right:14px;top:14px}.price{font-size:15px}.contact-photo{min-height:300px}.section-head{gap:22px}.foot .fine{max-width:45%}}
+    @media(max-width:740px){:root{--gutter:5vw}.top{height:67px;gap:11px}.quick{gap:12px}.quick .btn{width:38px;min-height:38px}.toggle{width:34px}.toggle i{width:24px}.top .brand span{font-size:18px}.top .brand{gap:7px}.top .brand svg{width:35px;height:35px}
+      .hero-body{display:flow-root;position:relative;padding-block:40px 0;min-height:auto}.cover{top:auto;height:clamp(268px,70vw,410px);bottom:0}.cover img{mask-image:none;width:116%;max-width:none;object-position:right 76%}.cover::after{background:linear-gradient(0deg,var(--black),transparent 24%),linear-gradient(180deg,var(--black),transparent 19%)}
+      h1{font-size:clamp(30px,9.2vw,54px);margin:18px 0 14px}.lead{max-width:28em;font-size:15px}.eyebrow{font-size:10px;gap:12px;letter-spacing:.13em}.eyebrow::before{width:29px}.actions{margin-top:23px}.actions .btn{font-size:14px;min-height:49px;padding-inline:15px}.rating{margin-top:24px;font-size:13px;margin-bottom:clamp(274px,72vw,421px);width:fit-content}.rating strong{font-size:19px}.rating .details{padding-left:12px;gap:4px}.stars{font-size:16px;letter-spacing:1px}
+      .section,#services{padding-block:45px}h2{font-size:clamp(25px,6.65vw,35px)}.section-head{gap:12px;margin-bottom:24px;flex-wrap:wrap}.section-head .jump{font-size:13px}.section-head .jump .icon{width:16px}.section-head .rule{min-width:12px}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service,.service:nth-child(2),.service:nth-child(n+4){grid-column:span 1;min-height:200px}.service:first-child{grid-column:1/-1;min-height:218px}.service h3{font-size:clamp(15px,3vw,19px);letter-spacing:-.035em}.service:first-child h3{font-size:21px}.service{border-radius:13px;padding:15px}.service .price{margin-top:6px}
+      .types{gap:6px;margin-bottom:27px}.types span{font-size:13px;gap:9px;padding-block:14px}.types svg{width:58px;height:22px}.option{padding:15px 0;gap:10px;font-size:15px}.item-price{font-size:14px}.summary{padding:24px 20px}.summary .btn{font-size:14px;padding:12px 8px;min-height:51px}.split{gap:24px}.summary .eyebrow{margin-bottom:19px}#summary-line{font-size:15px;margin-bottom:18px}.fine{font-size:13px}
+      .contacts h2{margin-bottom:24px}.contact-photo{min-height:250px}.contact-photo .btn{min-height:48px;left:20px;bottom:20px}.foot{flex-wrap:wrap;gap:22px}.foot .fine{order:3;max-width:none;font-size:12px}.foot .circle{width:42px;height:42px}}
+    @media(max-width:535px){.top .phone{font-size:0;display:flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid var(--line);border-radius:50%}.top .phone svg{display:block;width:18px;height:18px}.quick{gap:7px}.quick .phone{margin:0}.actions{display:grid;grid-template-columns:1fr;gap:9px}.actions .btn{font-size:15px}.actions .btn .icon{width:20px;height:20px}.actions .solid .icon{margin-left:7px}.lead{font-size:14px}.section-head .jump{font-size:0;gap:0;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;justify-content:center}.section-head .jump .icon{width:18px;height:18px}.service-grid{gap:10px}.service{padding:13px}.service .circle{width:31px;height:31px;right:11px;top:11px}.service .icon{width:17px}.service h3{font-size:clamp(13px,3.7vw,18px);overflow-wrap:anywhere}.service:first-child h3{font-size:19px}.price{font-size:14px}.rating{gap:8px}.rating .details{padding-left:9px}}
+    @media(min-width:536px){.top .phone svg{display:none}}
+    @media(max-width:374px){.quick{gap:5px}.top{gap:5px}.quick .btn,.top .phone{width:34px;min-height:34px;height:34px}.top .brand span{font-size:16px}.top .brand svg{width:31px}.rating{font-size:12px;gap:6px}.stars{font-size:14px}.rating .icon{display:none}.types span,.item-price{font-size:12px}.option{font-size:14px}.summary{padding:18px 12px}.summary .btn{font-size:13px}.service{padding:11px}.service h3{font-size:12px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body id="top">
+  <svg width="0" height="0" aria-hidden="true" class="absolute" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="lion" viewBox="0 0 64 64">
+      <path fill="currentColor" d="M4 19Q11 5 30 3Q41 2 48 9L49 4Q59 11 57 21L62 27L57 27L62 32L58 39L55 34L48 34L54 37L56 41L53 45L47 44L42 47L47 47L51 48L49 55Q44 53 39 60L36 54L32 63Q23 62 16 57Q19 46 29 38Q17 43 11 52Q6 47 4 40Q13 31 24 28Q12 28 2 34Q1 27 3 22Q14 17 24 19Q15 15 4 19Z"/>
+      <path fill="#0b0c0d" d="M34 8Q44 10 47 19L40 15L43 19L30 12L38 14ZM39 22L50 22L55 26L50 25L49 27ZM39 32Q51 31 52 33Q44 32 39 37Z"/>
+    </symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24"><path d="M20.9 11.7a9 9 0 0 1-13.35 8L2.6 21l1.32-4.8a9 9 0 1 1 16.98-4.5Z"/><path stroke="none" fill="currentColor" d="M8.4 6.7c.5 0 .7.1.9.6l1 2.2c.16.4-.06.7-.33 1l-.6.72c-.18.2-.14.4 0 .62.77 1.34 1.86 2.3 3.34 2.97.25.1.45.07.61-.12l1-1.2c.23-.26.44-.3.78-.17l2.32 1.1c.3.14.41.25.39.53-.13 1.7-1.4 2.61-3.1 2.5-2.48-.17-6.08-2.36-7.8-5.74-.93-1.8-.9-3.48.62-4.79.23-.2.53-.22.87-.22Z"/></symbol>
+    <symbol id="telegram" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M21.8 3.7c.5.4.3 1.4.2 2.1l-3.1 14.1c-.3 1.2-1 1.5-2.1.9l-6.3-4.7c-.8-.6-.5-1.2.1-1.8L18 7.5c.4-.4.1-.7-.4-.4L8.2 13c-.6.4-1.3.5-2 .3L2 12c-1.3-.4-1.2-1.2.4-1.9L20 3.6c.8-.3 1.4-.3 1.8.1Z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="wheels" viewBox="0 0 88 32"><circle cx="19" cy="23" r="5.6"/><circle cx="69" cy="23" r="5.6"/><path d="M25 24h38"/></symbol>
+  </svg>
+  <header class="relative">
+    <div class="wrap top flex items-center justify-between">
+      <a class="brand" href="#top" aria-label="INVADER — в начало"><svg aria-hidden="true"><use href="#lion"/></svg><span>INVADER</span></a>
+      <nav aria-label="Основная навигация" class="nav flex items-center">
+        <a href="#services">Услуги</a><a href="#calculator">Калькулятор</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#contacts" class="address flex items-center"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span>Тюмень, ул. Ю.-Р.Г. Эрвье, 32 ст1, 1 этаж</span></a>
+      <div class="quick flex items-center">
+        <a class="link phone" href="tel:+73452908080" aria-label="Позвонить: +7 (3452) 90-80-80"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 3 3 5-2.5 2.6a15 15 0 0 0 6 6L16 14l5 3v2c0 1.5-1.2 2.4-3 2C10 19.4 4.6 14 3 6c-.4-1.8.5-3 2-3Z"/></svg>+7 (3452) 90-80-80</a>
+        <a class="btn" href="https://wa.me/79091908080" target="_blank" rel="noopener noreferrer" aria-label="Связаться в WhatsApp"><svg class="icon" aria-hidden="true"><use href="#whatsapp"/></svg><span>WhatsApp</span></a>
+        <a class="btn" href="https://t.me/invader_group" target="_blank" rel="noopener noreferrer" title="Telegram @invader_group" aria-label="Написать в Telegram @invader_group"><svg class="icon" aria-hidden="true"><use href="#telegram"/></svg><span>Telegram</span></a>
+      </div>
+      <button type="button" aria-controls="menu" aria-expanded="false" class="toggle" aria-label="Открыть меню"><i></i><i></i></button>
+    </div>
+    <nav id="menu" class="mobile" aria-label="Мобильная навигация" hidden>
+      <a href="#services">Услуги и цены</a><a href="#calculator">Калькулятор</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+      <a class="gold" href="tel:+73452908080">+7 (3452) 90-80-80</a>
+      <a class="gold" href="https://t.me/invader_group" target="_blank" rel="noopener noreferrer">Telegram · @invader_group</a>
+      <a class="muted" href="#contacts">Тюмень, ул. Ю.-Р.Г. Эрвье, 32 ст1, 1 этаж</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero relative overflow-hidden" aria-labelledby="main-title">
+      <div class="cover" aria-hidden="true">
+        <img src="img_1.webp" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap hero-body relative">
+        <p class="eyebrow">Детейлинг-студия в Тюмени</p>
+        <h1 id="main-title">Защита и уход<br><span class="gold">за вашим авто</span></h1>
+        <p class="lead">Оклейка плёнкой, полировка, химчистка салона и&nbsp;шумоизоляция. С&nbsp;вниманием к&nbsp;каждой детали.</p>
+        <div class="actions flex items-center">
+          <a href="#calculator" class="btn solid">Рассчитать стоимость <svg class="icon rise" aria-hidden="true"><use href="#out"/></svg></a>
+          <a class="btn" id="book" href="https://wa.me/79091908080" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#whatsapp"/></svg>Записаться в WhatsApp</a>
+        </div>
+        <a href="#reviews" class="rating flex items-center" aria-label="Рейтинг 5 из 5, 59 реальных отзывов в 2ГИС">
+          <strong>5.0</strong><span class="stars" aria-hidden="true">★★★★★</span><span class="details flex items-center">59 реальных отзывов в 2ГИС <svg class="icon" aria-hidden="true"><use href="#out"/></svg></span>
+        </a>
+        <a href="#services" class="scroll" aria-label="Перейти к услугам"><svg class="icon" aria-hidden="true" style="transform:rotate(90deg)"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="services-title">Услуги и цены</h2><span class="rule"></span>
+          <a href="#calculator" class="jump" aria-label="Перейти к калькулятору">Перейти к калькулятору <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <div class="grid service-grid reveal">
+          <a href="#calculator" class="service relative overflow-hidden" data-price="60000" data-name="Оклейка защитной плёнкой">
+            <img class="absolute inset-0" src="img_2.webp" alt=""><span class="circle"><svg class="icon rise" aria-hidden="true"><use href="#out"/></svg></span>
+            <div><h3>Оклейка защитной плёнкой</h3><span class="price">от 60 000 ₽</span></div>
+          </a>
+          <a href="#calculator" class="service relative overflow-hidden" data-price="80000" data-name="Полная оклейка винилом">
+            <img class="absolute inset-0" src="img_3.webp" alt=""><span class="circle"><svg class="icon rise" aria-hidden="true"><use href="#out"/></svg></span>
+            <div><h3>Полная оклейка винилом</h3><span class="price">от 80 000 ₽</span></div>
+          </a>
+          <a href="#calculator" class="service relative overflow-hidden" data-price="12000" data-name="Комплексная полировка">
+            <img class="absolute inset-0" src="img_4.webp" alt=""><span class="circle"><svg class="icon rise" aria-hidden="true"><use href="#out"/></svg></span>
+            <div><h3>Комплексная полировка</h3><span class="price">от 12 000 ₽</span></div>
+          </a>
+          <a href="#calculator" class="service relative overflow-hidden" data-price="1200" data-name="Химчистка салона">
+            <img loading="lazy" class="absolute inset-0" src="img_5.webp" alt=""><span class="circle"><svg class="icon rise" aria-hidden="true"><use href="#out"/></svg></span>
+            <div><h3>Химчистка салона</h3><span class="price">от 1 200 ₽</span></div>
+          </a>
+          <a href="#calculator" class="service relative overflow-hidden" data-price="7000" data-name="Шумоизоляция">
+            <img loading="lazy" class="absolute inset-0" src="img_6.webp" alt=""><span class="circle"><svg class="icon rise" aria-hidden="true"><use href="#out"/></svg></span>
+            <div><h3>Шумоизоляция</h3><span class="price">от 7 000 ₽</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="section dark" id="calculator" aria-labelledby="calc-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="calc-title">Расчёт стоимости</h2><span class="rule"></span></div>
+        <form class="split grid reveal" id="calc">
+          <div>
+            <fieldset>
+              <legend>Класс автомобиля</legend>
+              <div class="types grid">
+                <label><input type="radio" name="car" value="Седан" data-factor="100" class="choice" checked><span><svg aria-hidden="true" viewBox="0 0 88 32"><use href="#wheels"/><path d="M13 24H5L3 20l2-6 12-2 13-6q3-1 7-1h10q4 0 9 3l8 5 14 2q6 1 6 9h-9M27 12h29M41 6v6"/></svg>Седан</span></label>
+                <label><input type="radio" name="car" value="Кроссовер" data-factor="115" class="choice"><span><svg aria-hidden="true" viewBox="0 0 88 32"><use href="#wheels"/><path d="M13 24H5L3 20 6 11l7-7q5-1 12-1h21q5 0 10 3l9 6 13 2q6 1 6 10h-9M15 11h42M41 5v6"/></svg>Кроссовер</span></label>
+                <label><input type="radio" name="car" value="Внедорожник" data-factor="130" class="choice"><span><svg aria-hidden="true" viewBox="0 0 88 32"><use href="#wheels"/><path d="M13 24H5L4 18 6 5q0-3 4-3h40q4 0 7 4l5 5 17 2q5 1 5 11h-9M12 11h43M26 4v7M41 4v7"/></svg>Внедорожник</span></label>
+              </div>
+            </fieldset>
+            <fieldset id="options"><legend>Выберите услуги</legend></fieldset>
+          </div>
+          <div class="summary">
+            <p class="eyebrow">Предварительная стоимость</p>
+            <output id="total" aria-live="polite">0 ₽</output>
+            <p id="summary-line">Выберите хотя бы одну услугу</p>
+            <button id="send" class="btn w-full solid" type="submit" disabled><svg class="icon" style="margin-left:0" aria-hidden="true"><use href="#whatsapp"/></svg>Отправить расчёт в WhatsApp</button>
+            <p class="fine">Стартовые цены — из 2ГИС. Для оценки учтён размер кузова: кроссовер +15%, внедорожник +30%. Точную сумму мастер назовёт после осмотра автомобиля.</p>
+            <button class="reset link" type="reset" hidden>Сбросить выбор</button>
+          </div>
+        </form>
+        <template id="row"><label class="option"><input type="checkbox" class="choice" name="service"><span class="check"><svg class="icon" aria-hidden="true"><use href="#tick"/></svg></span><span class="name"></span><span class="item-price"></span></label></template>
+      </div>
+    </section>
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="reviews-title">Отзывы клиентов</h2><span class="rule"></span>
+          <a class="jump" href="https://2gis.ru/tyumen/firm/70000001035323860/tab/reviews" target="_blank" rel="noopener noreferrer" aria-label="Все отзывы в 2ГИС">Все отзывы в 2ГИС <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <div class="feedback reveal">
+          <div class="score">
+            <p class="eyebrow">Рейтинг в 2ГИС</p>
+            <div class="gauge">
+              <svg viewBox="0 0 260 153" fill="none" stroke="currentColor" aria-hidden="true">
+                <path d="M10 132a120 120 0 0 1 240 0" stroke-width="3"/>
+                <path d="M21 132a109 109 0 0 1 218 0" stroke-width="10" pathLength="120" stroke-dasharray=".54 1.46"/>
+                <path d="M26 132a104 104 0 0 1 208 0" stroke-width="20" pathLength="120" stroke-dasharray="1 9" stroke-dashoffset=".5"/>
+              </svg>
+              <b>5.0</b><span class="stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p>92 оценки <span>·</span> 59 отзывов</p>
+          </div>
+          <div class="review-list">
+            <figure class="review">
+              <figcaption><b>Евгений Языков</b><time datetime="2026-02-06">6 февраля 2026</time></figcaption>
+              <span class="avatar" aria-hidden="true">ЕЯ</span>
+              <span class="stars" role="img" aria-label="5 из 5">★★★★★</span>
+              <blockquote>«Отличная студия! 5 баллов 👍🏻»</blockquote>
+            </figure>
+            <figure class="review">
+              <figcaption><b>Виктор Михайлов</b><time datetime="2026-04-17">17 апреля 2026</time></figcaption>
+              <span class="avatar" aria-hidden="true">ВМ</span>
+              <span class="stars" role="img" aria-label="5 из 5">★★★★★</span>
+              <blockquote>«Хорошая компания! Профессионалы&nbsp;👍🏻»</blockquote>
+            </figure>
+            <figure class="review">
+              <figcaption><b>Ирина</b><time datetime="2026-04-02">2 апреля 2026</time></figcaption>
+              <span class="avatar" aria-hidden="true">И</span>
+              <span class="stars" role="img" aria-label="5 из 5">★★★★★</span>
+              <blockquote>«Всё супер 👍»</blockquote>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section dark" id="contacts" aria-labelledby="contact-title">
+      <div class="wrap grid contacts reveal">
+        <div>
+          <h2 id="contact-title">Контакты</h2>
+          <dl>
+            <div><dt class="caption">Студия INVADER</dt><dd><span class="street">Тюмень, ул. Ю.-Р.Г. Эрвье, 32 ст1, 1 этаж</span><p class="fine">Европейский микрорайон, Центральный округ</p></dd></div>
+            <div><dt class="caption">Время работы</dt><dd><time datetime="09:00">09:00</time> — <time datetime="19:00">19:00</time></dd></div>
+            <div><dt class="caption">Связь со студией</dt><dd class="directory">
+              <a class="link" href="tel:+73452908080">+7 (3452) 90-80-80</a>
+              <a class="link" href="tel:+79091908080">+7 (909) 190-80-80</a>
+              <a class="link" href="mailto:invadergroup.tmn@gmail.com">invadergroup.tmn@gmail.com</a>
+              <div class="messengers">
+                <a href="https://wa.me/79091908080" target="_blank" rel="noopener noreferrer" class="btn"><svg class="icon" aria-hidden="true"><use href="#whatsapp"/></svg><span>WhatsApp<small>Написать в чат</small></span></a>
+                <a href="https://t.me/invader_group" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Написать в Telegram @invader_group"><svg class="icon" aria-hidden="true"><use href="#telegram"/></svg><span>Telegram<small>@invader_group</small></span></a>
+              </div>
+            </dd></div>
+          </dl>
+        </div>
+        <div class="contact-photo relative overflow-hidden">
+          <img class="absolute inset-0" src="img_7.webp" alt="Мастер очищает кузов автомобиля">
+          <a class="btn solid" href="https://2gis.ru/tyumen/firm/70000001035323860" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" style="margin:0"><use href="#pin"/></svg>Открыть в 2ГИС <svg class="icon rise" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot flex items-center justify-between">
+      <a class="brand" href="#top" aria-label="В начало страницы"><svg aria-hidden="true"><use href="#lion"/></svg><span>INVADER</span></a>
+      <p class="fine">Демо-версия сайта разработана специально для INVADER</p>
+      <a class="circle" href="#top" aria-label="Наверх"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+  <script>
+    const $ = selector => document.querySelector(selector);
+    const toggle = $('.toggle');
+    const menu = $('#menu');
+    function openMenu(open) {
+      menu.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+    }
+    toggle.addEventListener('click', () => openMenu(menu.hidden));
+    document.addEventListener('click', event => {
+      if (!menu.hidden && !toggle.contains(event.target)) openMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !menu.hidden) {
+        openMenu(false);
+        toggle.focus();
+      }
+    });
+    document.addEventListener('focusin', event => {
+      if (!event.target.closest('header')) openMenu(false);
+    });
+    matchMedia('(max-width:975px)').addEventListener('change', () => openMenu(false));
+
+    // Плавный переход между разделами. При ручной прокрутке управление сразу возвращается пользователю.
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    let scrollFrame;
+    const stopScroll = () => cancelAnimationFrame(scrollFrame);
+    ['wheel', 'touchstart', 'pointerdown', 'keydown', 'popstate'].forEach(type => {
+      window.addEventListener(type, stopScroll, {passive:true});
+    });
+    document.addEventListener('click', event => {
+      const link = event.target.closest('a[href^="#"]');
+      if (!link || event.defaultPrevented || event.button || event.ctrlKey || event.metaKey ||
+          event.shiftKey || event.altKey || reduceMotion.matches) return;
+      const target = document.getElementById(link.hash.slice(1));
+      if (!target) return;
+      event.preventDefault();
+      stopScroll();
+      if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+      const start = window.scrollY;
+      const limit = document.documentElement.scrollHeight - innerHeight;
+      const end = Math.min(limit, Math.max(0, start + target.getBoundingClientRect().top - 12));
+      const duration = Math.min(880, 340 + Math.abs(end - start) * .2);
+      const began = performance.now();
+      function move(now) {
+        const t = Math.max(0, Math.min(1, (now - began) / duration));
+        const eased = t < .5 ? 4 * t ** 3 : 1 - 4 * (1 - t) ** 3;
+        window.scrollTo({top:start + (end - start) * eased, behavior:'instant'});
+        if (t < 1) scrollFrame = requestAnimationFrame(move);
+        else {
+          target.setAttribute('tabindex', '-1');
+          target.focus({preventScroll:true});
+          target.addEventListener('blur', () => target.removeAttribute('tabindex'), {once:true});
+        }
+      }
+      scrollFrame = requestAnimationFrame(move);
+    });
+
+    const whatsapp = text => 'https://wa.me/79091908080?text=' + encodeURIComponent(text);
+    $('#book').href = whatsapp('Здравствуйте, INVADER! Хочу записаться на детейлинг. Подскажите, пожалуйста, когда можно приехать?');
+    const form = $('#calc');
+    const format = new Intl.NumberFormat('ru-RU');
+    const money = value => format.format(value) + ' ₽';
+    // Карточки услуг — источник базовых цен. Коэффициенты классов задаются в data-factor.
+    const services = [...document.querySelectorAll('.service')].map(card => {
+      const { name, price } = card.dataset;
+      const row = $('#row').content.firstElementChild.cloneNode(true);
+      const input = row.querySelector('input');
+      input.value = name;
+      row.querySelector('.name').textContent = name;
+      $('#options').append(row);
+      card.addEventListener('click', () => {
+        input.checked = true;
+        calculate();
+      });
+      return {name, base:Number(price), input, label:row.querySelector('.item-price')};
+    });
+    function calculate() {
+      const car = form.querySelector('[name=car]:checked');
+      const selected = [];
+      let sum = 0;
+      for (const item of services) {
+        const amount = Math.round(item.base * Number(car.dataset.factor) / 100);
+        item.label.textContent = 'от ' + money(amount);
+        if (item.input.checked) {
+          sum += amount;
+          selected.push(`• ${item.name} — от ${money(amount)}`);
+        }
+      }
+      const total = (sum ? 'от ' : '') + money(sum);
+      $('#total').textContent = total;
+      $('#summary-line').textContent = sum ? `${car.value} · Выбрано услуг: ${selected.length}` : 'Выберите хотя бы одну услугу';
+      $('#send').disabled = !sum;
+      $('.reset').hidden = !sum && car.defaultChecked;
+      if (!sum) return;
+      return ['Здравствуйте, INVADER! Хочу уточнить стоимость и записаться.', `Класс авто: ${car.value}`, ...selected, `Предварительный итог: ${total}`].join('\n');
+    }
+    form.addEventListener('change', calculate);
+    form.addEventListener('reset', () => requestAnimationFrame(calculate));
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const message = calculate();
+      if (message) window.open(whatsapp(message), '_blank', 'noopener,noreferrer');
+    });
+    calculate();
+    window.addEventListener('pageshow', calculate);
+
+    // Размеры блоков могут измениться после загрузки шрифтов и CDN-стилей,
+    // поэтому анимация появления инициализируется только после window.load.
+    window.addEventListener('load', () => {
+      const blocks = [...document.querySelectorAll('.reveal')];
+      const show = block => {
+        block.classList.remove('waiting');
+        block.classList.add('is-visible');
+      };
+      const inViewport = block => {
+        const rect = block.getBoundingClientRect();
+        return rect.bottom > 0 && rect.top < innerHeight;
+      };
+
+      if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const observer = new IntersectionObserver(entries => {
+          for (const entry of entries) if (entry.isIntersecting) {
+            show(entry.target);
+            observer.unobserve(entry.target);
+          }
+        }, {threshold:0.05, rootMargin:'0px 0px -20px 0px'});
+
+        blocks.forEach(block => {
+          if (inViewport(block)) show(block);
+          else {
+            block.classList.add('waiting');
+            observer.observe(block);
+          }
+        });
+
+        // Страховка для первого экрана: после полной загрузки шрифтов,
+        // изображений и внешние стили показываем всё, что уже видно пользователю.
+        window.setTimeout(() => {
+          blocks.forEach(block => {
+            if (inViewport(block)) {
+              show(block);
+              observer.unobserve(block);
+            }
+          });
+        }, 800);
+      } else {
+        blocks.forEach(show);
+      }
+    });
+  </script>
+</body>
+</html>
